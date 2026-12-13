@@ -1,11 +1,4 @@
-// ============================================================================
-// SINGLE SOURCE OF CONTENT — every text (FR / EN / AR), price, link, image path
-// and section order lives in this file. Texts are written with T(fr, en, ar).
-// French is the default language; if a translation is missing, French is used.
-// Accent markup inside titles:  *word* = pale-blue italic,  ~word~ = gold italic,  \n = line break.
-// Components receive the already-resolved content (see src/lib/content.js), so a
-// dashboard can be added later by only changing getContent() to read from a database.
-// ============================================================================
+
 const T = (fr, en, ar) => ({ fr, en, ar });
 
 export const LANGS = {
@@ -33,9 +26,9 @@ export const SITE = {
     "منذ 2019 ترافق سوليل العلامات والمبدعين الطموحين: تصميم شعار وهوية بصرية وتصاميم سوشيال ميديا وتصوير منتجات وفيديوهات مدعومة بالذكاء الاصطناعي. اطلب خدمتك بنقرات قليلة."
   ),
   keywords: T(
-    ["création de logo", "identité visuelle", "design réseaux sociaux", "photographie produit", "vidéo IA", "montage vidéo", "graphiste"],
-    ["logo design", "visual identity", "social media design", "product photography", "AI video", "video editing", "graphic designer"],
-    ["تصميم شعار", "هوية بصرية", "تصميم سوشيال ميديا", "تصوير منتجات", "فيديو ذكاء اصطناعي", "مونتاج فيديو", "مصمم جرافيك"]
+    ["Soleil", "Shams", "Shams Soleil", "شمس", "شمس سوليل", "مصممة شمس", "SOLEIL Creative Design", "Soleil design", "سوليل", "سوليل للتصميم", "سوليل كرييتف ديزاين", "Soleil Creative Design Egypt", "création de logo", "identité visuelle", "design réseaux sociaux", "photographie produit", "vidéo IA", "montage vidéo", "graphiste"],
+    ["Soleil", "Shams", "Shams Soleil", "شمس", "شمس سوليل", "مصممة شمس", "SOLEIL Creative Design", "Soleil design", "سوليل", "سوليل للتصميم", "سوليل كرييتف ديزاين", "Soleil Creative Design Egypt", "logo design", "visual identity", "social media design", "product photography", "AI video", "video editing", "graphic designer"],
+    ["Soleil", "Shams", "Shams Soleil", "شمس", "شمس سوليل", "مصممة شمس", "SOLEIL Creative Design", "Soleil design", "سوليل", "سوليل للتصميم", "سوليل كرييتف ديزاين", "Soleil Creative Design Egypt", "تصميم شعار", "هوية بصرية", "تصميم سوشيال ميديا", "تصوير منتجات", "فيديو ذكاء اصطناعي", "مونتاج فيديو", "مصمم جرافيك"]
   ),
   copyright: T("© 2026 SOLEIL — Creative Design", "© 2026 SOLEIL — Creative Design", "© 2026 SOLEIL — Creative Design"),
 };

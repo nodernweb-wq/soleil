@@ -31,7 +31,7 @@ export function jsonLd(c) {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "ProfessionalService", "@id": `${SITE.url}/#org`, name: `${SITE.name} ${SITE.sub}`, url: SITE.url, description: SITE.description, image: `${SITE.url}${SITE.ogImage}`, logo: `${SITE.url}/icon-512.png`, foundingDate: String(SITE.since), inLanguage: ["fr", "en", "ar"],
+        "@type": "ProfessionalService", "@id": `${SITE.url}/#org`, name: `${SITE.name} ${SITE.sub}`, alternateName: ["Soleil", "Soleil Creative Design", "Soleil design", "سوليل", "سوليل للتصميم الإبداعي", "Shams", "شمس", "شمس سوليل"], url: SITE.url, description: SITE.description, image: `${SITE.url}${SITE.ogImage}`, logo: `${SITE.url}/icon-512.png`, foundingDate: String(SITE.since), inLanguage: ["fr", "en", "ar"],
         sameAs: SOCIALS.map((s) => s.url).filter(Boolean),
         hasOfferCatalog: { "@type": "OfferCatalog", name: SERVICES.title.replace(/[*~]/g, ""), itemListElement: [...SERVICES.groups.flatMap((g) => g.items.map((i) => offer(i.title, i.price, i.text))), ...PACKS.items.map((p) => offer(p.title, p.price, p.features.join(", ")))] },
       },
