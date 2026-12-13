@@ -1,3 +1,4 @@
+import Reveal from "./Reveal";
 import { getContent, LANGS } from "@/lib/content";
 import Nav from "./Nav";
 import Hero from "./Hero";
@@ -22,6 +23,7 @@ export default async function Home({ lang }) {
       <main>{c.SECTIONS.filter((s) => s.on && MAP[s.id]).map((s) => { const S = MAP[s.id]; return <S key={s.id} c={c} />; })}</main>
       <Footer c={c} />
       <Fabs c={c} />
+      <Reveal />
     </>
   );
 }
