@@ -41,6 +41,7 @@ export const SCHEMA = [
   ] },
   { k: "SERVICES", l: "الخدمات", t: "group", fields: [
     X("badge", "الشارة"), A("title", `العنوان (${H})`, { max: 100 }), X("hesitate", "جملة واتساب أسفل الخدمات"),
+    B("showPrices", "إظهار أسعار الخدمات (لو مقفول مفيش أي سعر بيظهر في الموقع)"),
     R("groups", "المجموعات والخدمات", [
       ID(), S("icon", "الأيقونة", [["palette", "ألوان"], ["grid", "شبكة"], ["camera", "كاميرا"], ["sparkle", "نجوم"]]), X("title", "اسم المجموعة", { max: 40 }),
       R("items", "الخدمات", [ID(), N("price", "السعر (€)", { min: 0, max: 100000 }), X("unit", "بعد السعر (مثال /mois)", { max: 14 }), X("title", "الاسم", { max: 50 }), X("text", "الوصف", { max: 90 })], { max: 12, titleKey: "title" }),

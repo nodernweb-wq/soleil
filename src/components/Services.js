@@ -12,7 +12,7 @@ export default function Services({ c }) {
       <div className="min-w-0">
         <h4 className="text-[15px] font-bold leading-snug">{it.title}</h4>
         <p className="mt-1 text-[13px] leading-[1.5] text-mute">{it.text}</p>
-        <p className="mt-2 text-[13px] font-bold text-gold">{UI.from} {fmt(it.price)} €{it.unit || ""}</p>
+        {s.showPrices !== false && it.price > 0 && <p className="mt-2 text-[13px] font-bold text-gold">{UI.from} {fmt(it.price)} €{it.unit || ""}</p>}
       </div>
       <AddBtn id={it.id} add={UI.add} added={UI.added} />
     </div>

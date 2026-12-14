@@ -4,7 +4,7 @@ import Express from "./Express";
 export default function ExpressSection({ c }) {
   const { EXPRESS: e, SERVICES, PACKS, WHEEL, UI, CONTACT } = c;
   const catalog = {};
-  SERVICES.groups.forEach((g) => g.items.forEach((i) => (catalog[i.id] = { name: i.title, price: i.price, unit: i.unit || "" })));
+  SERVICES.groups.forEach((g) => g.items.forEach((i) => (catalog[i.id] = { name: i.title, price: SERVICES.showPrices === false ? 0 : i.price, unit: i.unit || "" })));
   PACKS.items.forEach((p) => (catalog[p.id] = { name: p.title, price: p.price }));
   WHEEL.prizes.forEach((p) => (catalog[`prize:${p.id}`] = { name: `🎁 ${p.label}`, price: 0 }));
   return (

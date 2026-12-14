@@ -57,7 +57,7 @@ export default function Express({ e, catalog, wa, email, remove, lang }) {
                 {sel.map((id) => (
                   <li key={id} className="flex items-center justify-between gap-3 rounded-xl border border-rule bg-bg0/60 px-4 py-3 text-[14px]">
                     <span className="font-semibold">{catalog[id].name}</span>
-                    <span className="flex items-center gap-3"><span className="font-bold text-gold">{catalog[id].price ? `${fmt(catalog[id].price)} €${catalog[id].unit || ""}` : "🎁"}</span><button type="button" onClick={() => toggle(id)} aria-label={`${remove} ${catalog[id].name}`} className="text-white/50 hover:text-white"><Icon n="close" className="h-4 w-4" /></button></span>
+                    <span className="flex items-center gap-3"><span className="font-bold text-gold">{catalog[id].price ? `${fmt(catalog[id].price)} €${catalog[id].unit || ""}` : id.startsWith("prize:") ? "🎁" : ""}</span><button type="button" onClick={() => toggle(id)} aria-label={`${remove} ${catalog[id].name}`} className="text-white/50 hover:text-white"><Icon n="close" className="h-4 w-4" /></button></span>
                   </li>
                 ))}
               </ul>

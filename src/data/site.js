@@ -152,6 +152,7 @@ export const WORK = {
 
 // icon: palette | grid | camera | sparkle · price in € · unit shown after the price (optional)
 export const SERVICES = {
+  showPrices: true, // false = no prices anywhere in the services / order summary
   badge: T("NOS SERVICES", "OUR SERVICES", "خدماتنا"),
   title: T("Choisissez vos *services*", "Choose your *services*", "اختر *خدماتك*"),
   hesitate: T("Vous hésitez ? Écrivez-nous sur WhatsApp", "Not sure? Write to us on WhatsApp", "لست متأكداً؟ راسلنا على واتساب"),

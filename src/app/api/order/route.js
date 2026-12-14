@@ -26,7 +26,7 @@ export async function POST(req) {
 
     const c = await getContent("fr");
     const cat = {};
-    c.SERVICES.groups.forEach((g) => g.items.forEach((i) => (cat[i.id] = { name: i.title, price: i.price, unit: i.unit || "" })));
+    c.SERVICES.groups.forEach((g) => g.items.forEach((i) => (cat[i.id] = { name: i.title, price: c.SERVICES.showPrices === false ? 0 : i.price, unit: i.unit || "" })));
     c.PACKS.items.forEach((p) => (cat[p.id] = { name: p.title, price: p.price, unit: "" }));
     const ids = [...new Set(Array.isArray(b.ids) ? b.ids.filter((x) => typeof x === "string" && cat[x]) : [])].slice(0, 25);
     const items = ids.map((id) => ({ id, ...cat[id] }));
